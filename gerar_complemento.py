@@ -17,7 +17,8 @@
 """Uso: python gerar_complemento.py
 
 Lê a versão do addon/manifest.ini e grava dist/voznativa-VERSAO.nvda-addon.
-Ficam de fora arquivos gerados pelo Python (__pycache__, .pyc) e o dosvox.ini,
+Vão junto, na raiz do pacote, a licença (COPYING), o aviso de origem (NOTICE.md) e
+as licenças de terceiros (LICENCAS-TERCEIROS.txt). Ficam de fora arquivos gerados pelo Python (__pycache__, .pyc) e o dosvox.ini,
 que o complemento cria sozinho na primeira vez que é usado.
 """
 
@@ -28,6 +29,7 @@ import zipfile
 RAIZ = os.path.dirname(os.path.abspath(__file__))
 ORIGEM = os.path.join(RAIZ, "addon")
 DESTINO = os.path.join(RAIZ, "dist")
+AVISOS = ("COPYING", "NOTICE.md", "LICENCAS-TERCEIROS.txt")
 
 
 def versao():
@@ -53,6 +55,8 @@ def main():
                     continue
                 caminho = os.path.join(pasta, nome)
                 pacote.write(caminho, os.path.relpath(caminho, ORIGEM))
+        for nome in AVISOS:
+            pacote.write(os.path.join(RAIZ, nome), nome)
     print("Complemento gerado:", saida)
 
 

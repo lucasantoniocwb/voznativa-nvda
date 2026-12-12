@@ -43,10 +43,10 @@ O arquivo sai na pasta `dist/`.
   (<https://github.com/Edson-Miranda/voz-nativa-dosvox-nvda>).
 - Esta versão: Lucas Antonio Ferreira de Oliveira, a partir do trabalho de Edson Miranda.
 - Os nomes de emojis e símbolos (`descricoes.dic`) vêm do NVDA, de NV Access e
-  colaboradores, sob a GNU General Public License, versão 2 ou posterior, e usam os
-  nomes do Unicode CLDR.
+  colaboradores, sob a GNU General Public License, versão 2 ou posterior, e do Unicode
+  CLDR, sob a Licença Unicode, versão 3.
 
-Veja também o arquivo `NOTICE.md`.
+Veja também os arquivos `NOTICE.md` e `LICENCAS-TERCEIROS.txt`.
 
 ## Licença
 
